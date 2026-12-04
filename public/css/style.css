@@ -1,0 +1,49 @@
+/* Dasar */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Inter, Arial, sans-serif; background: #fff; }
+
+/* Navbar */
+nav { display: flex; justify-content: space-between; align-items: center; padding: 12px 5%; background: #fdf5f5; }
+.logo { height: 45px; }
+nav a { color: #000; text-decoration: none; margin-left: 40px; }
+
+/* Bagian biru Dashboard */
+.hero { display: flex; justify-content: space-between; align-items: center; gap: 30px; padding: 50px 10%; background: #1c1e55; color: #fff; }
+.hero h1 { color: #4a7c00; margin-bottom: 25px; }
+.hero p { margin-bottom: 25px; }
+.hero img { width: 380px; max-width: 100%; border-radius: 25px; }
+.btn { display: inline-block; background: #4a7c00; color: #fff; padding: 10px 22px; border-radius: 8px; text-decoration: none; }
+
+/* Fasilitas */
+.fasilitas { background: #babbbf; padding: 30px 5% 15px; }
+.fasilitas h2 { color: #1c1e55; margin-bottom: 8px; }
+
+/* Kartu */
+.grid { display: grid; gap: 15px; }
+.lab { grid-template-columns: repeat(4, 1fr); margin: 20px 0; }
+.guru { grid-template-columns: repeat(3, 1fr); padding: 30px 5%; }
+.card { background: #1c1e55; color: #fff; padding: 12px; text-align: center; }
+.kotak { display: block; width: 100%; height: 160px; object-fit: contain; background: #d9d9d9; border-radius: 25px; margin-bottom: 15px; }
+img.kotak { background: transparent; }
+.kosong { background: linear-gradient(to top right, transparent 49.7%, #777 50%, transparent 50.3%), linear-gradient(to bottom right, transparent 49.7%, #777 50%, transparent 50.3%), #d9d9d9; }
+
+/* Judul Data Guru dan About */
+.judul { background: #1c1e55; color: #fff; padding: 35px 8%; }
+.judul h1 { color: #4a7c00; margin-bottom: 8px; }
+
+/* Profil About */
+.profil { display: flex; gap: 30px; width: 80%; margin: 30px auto; padding: 25px; background: #4a4a78; color: #fff; }
+.profil img { width: 250px; height: 280px; object-fit: cover; border-radius: 30px; }
+.profil h2 { margin: 20px 0; }
+.profil p { margin-bottom: 10px; }
+.deskripsi { background: #33346a; padding: 15px; border-radius: 15px; }
+.kembali { text-align: right; padding: 0 5% 25px; }
+
+/* Tampilan HP */
+@media (max-width: 700px) {
+    nav a { margin-left: 12px; font-size: 14px; }
+    .hero, .profil { flex-direction: column; }
+    .lab, .guru { grid-template-columns: repeat(2, 1fr); }
+    .profil { width: 90%; }
+    .profil img { width: 100%; }
+}
